@@ -4,7 +4,7 @@
 
 ## Playback function
 
-# Loading files
+# Loading JSON files
 
 # Generating HTML
 ## Generation for buttons
